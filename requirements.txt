@@ -6,3 +6,6 @@ soundfile
 scipy
 matplotlib
 tqdm
+pydub
+gunicorn
+audioop-lts
